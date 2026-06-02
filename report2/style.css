@@ -1,0 +1,216 @@
+/* =========================
+   BODY
+========================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background:#E5E1D3;   /* Soft Off White */
+    color:#2C1B12;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container{
+    width:95%;
+    margin:auto;
+    margin-top:30px;
+    background:#EDE0D4;   /* Cream Beige */
+    border-radius:25px;
+    padding:30px;
+    box-sizing:border-box;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+    text-align:center;
+    font-size:70px;
+    margin-bottom:40px;
+    letter-spacing:2px;
+    color:#4B2E1E;   /* Dark Brown */
+}
+
+/* =========================
+   GROUPS CONTAINER
+========================= */
+
+.groups-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+/* =========================
+   GROUP CARD
+========================= */
+
+.group-card{
+    background:#E5D2AB;   /* Light Brown */
+    border-radius:18px;
+    padding:25px 15px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+    border:2px solid transparent;
+}
+
+/* =========================
+   HOVER EFFECT
+========================= */
+
+.group-card:hover{
+    transform:translateY(-5px);
+    background:#D9BC8C;
+    border:2px solid #C8A27A;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   FOLDER ICON
+========================= */
+
+.folder-icon{
+    font-size:60px;
+    display:block;
+    margin-bottom:12px;
+    color:#000000;
+}
+
+/* =========================
+   GROUP NAME
+========================= */
+
+.group-name{
+    font-size:22px;
+    font-weight:bold;
+    color:#000000;   /* Black Text */
+    word-break:break-word;
+}
+
+/* =========================
+   REPORT TABLE
+========================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:40px;
+    background:#FFFDF9;
+    border-radius:15px;
+    overflow:hidden;
+    color:#2C1B12;
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+th{
+    background:#6F4E37;
+    color:white;
+    padding:18px;
+    font-size:18px;
+    text-align:left;
+}
+
+/* =========================
+   TABLE ROWS
+========================= */
+
+td{
+    padding:18px;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+    font-size:17px;
+}
+
+/* =========================
+   ROW HOVER
+========================= */
+
+tr:hover{
+    background:#F1E4D3;
+}
+
+/* =========================
+   DOWNLOAD BUTTON
+========================= */
+
+.download-btn{
+    background:#6F4E37;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.download-btn:hover{
+    background:#4B2E1E;
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-btn{
+    background:#8B5E3C;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-bottom:20px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#6F4E37;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:40px;
+    }
+
+    .groups-container{
+        grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    }
+
+    .group-card{
+        padding:18px 10px;
+    }
+
+    .folder-icon{
+        font-size:45px;
+    }
+
+    .group-name{
+        font-size:16px;
+    }
+
+    th,
+    td{
+        font-size:14px;
+        padding:12px;
+    }
+
+    .download-btn{
+        padding:8px 14px;
+        font-size:13px;
+    }
+}
